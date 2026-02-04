@@ -1,0 +1,47 @@
+1️⃣ git init
+git init
+This does NOT talk to GitHub or any online service.
+It only tells Git on your computer:
+“Start tracking this folder (ml_project) and remember its changes.”
+
+Git creates a hidden folder .git inside ml_project where it keeps all its history locally on your computer.
+✅ So far: everything is only on your computer.
+
+2️⃣ README.md
+You create a file in VS Code:
+ml_project/README.md
+You type something in it, e.g.:
+  # My ML Project
+  This project predicts house prices using machine learning.
+
+At this point:
+The file exists on your computer.
+Git knows the folder exists but does not yet track this file.
+
+3️⃣ Staging with git add
+git add README.md
+This stages the file.
+Think: Git now knows:
+“This is the file I want to include in the next snapshot.”
+But it is still local. Nothing is online yet.
+Git now knows:
+“This is the file I should include in the next snapshot (commit).”
+Git is also aware of all the content inside the file at this moment.
+
+4️⃣ Committing with git commit
+git commit -m "Add README"
+Git now saves a snapshot of the staged file inside the local .git folder.
+You can view the history:
+  git log
+
+✅ Everything is still on your computer. GitHub or any online repo has no idea yet.
+Git takes a snapshot of the staged file — all the content you wrote in README.md is saved in Git’s local history.
+Now, no matter what changes you make later in README.md, Git will remember this version
+
+Imagine your project is a notebook.
+You highlight the pages you want to save (git add) — that’s staging.
+Then you take a photo of those highlighted pages (git commit) and put it in an album (Git history).
+Later, you can go back and see what was on the page at that moment.
+
+Virtual environment → where your project runs, keeps dependencies safe and separate.
+setup.py → tells others how to install and run your project, including the dependencies.
